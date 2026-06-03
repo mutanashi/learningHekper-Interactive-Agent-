@@ -1,0 +1,6 @@
+slides/*
+!slides/feature/
+slides/feature/*
+!slides/feature/.gitkeep
+output/*
+!output/.gitkeep
